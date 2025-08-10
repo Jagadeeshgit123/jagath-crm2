@@ -1,0 +1,97 @@
+/* LandingPage.css */
+.landing-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, rgb(143, 172, 183), rgb(106, 184, 164), white);
+  padding: 1.5rem;
+}
+
+.landing-card {
+  background-color: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 32rem;
+  text-align: center;
+  border: 1px solid rgb(106, 184, 164);
+}
+
+.landing-logo {
+  width: 5rem;
+  height: 5rem;
+  margin: 0 auto 0.75rem;
+}
+
+.landing-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: rgb(14, 150, 135);
+  margin-bottom: 0.5rem;
+}
+
+.landing-subtitle {
+  color: #6b7280;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.login-cards {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.login-card {
+  width: 10rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 1.5rem 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-decoration: none;
+}
+
+.login-card:hover {
+  transform: scale(1.05);
+}
+
+.login-card.admin {
+  background: linear-gradient(to bottom right, #3b82f6, #2563eb);
+}
+
+.login-card.employee {
+  background: linear-gradient(to bottom right, #10b981, #059669);
+}
+
+.login-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  transition: transform 0.3s;
+}
+
+.login-card:hover .login-icon {
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.login-text {
+  font-weight: 600;
+}
+
+.footer-text {
+  color: #9ca3af;
+  font-size: 0.75rem;
+  margin-top: 2rem;
+}

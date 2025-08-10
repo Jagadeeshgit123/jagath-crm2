@@ -1,0 +1,344 @@
+/* Contacted Dashboard Styles */
+.contacted-dashboard {
+  min-height: 100vh;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #8FABB7 0%, #6AB8A4 100%);
+}
+
+.dashboard-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: white;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Filters & Search */
+.filters-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-select,
+.final-status-select,
+.demo-waiting-select {
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+  background-color: white;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-select:focus,
+.final-status-select:focus,
+.demo-waiting-select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(14, 150, 135, 0.5);
+  border-color: #0e9687;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0 0.75rem;
+  width: 16rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.search-icon {
+  color: #6b7280;
+  margin-right: 0.5rem;
+}
+
+.search-input {
+  outline: none;
+  padding: 0.5rem 0;
+  width: 100%;
+  border: none;
+  background: transparent;
+}
+
+.report-button {
+  padding: 0.5rem 1.25rem;
+  background-color: #0e9687;
+  color: white;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  transition: background-color 0.2s ease;
+}
+
+.report-button:hover {
+  background-color: #0c8278;
+}
+
+/* Report Type Buttons */
+.report-types {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.report-type-button {
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  border: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.report-type-button.hot {
+  background-color: #fecaca;
+  color: #991b1b;
+}
+
+.report-type-button.hot.active {
+  background-color: #dc2626;
+  color: white;
+}
+
+.report-type-button.warm {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.report-type-button.warm.active {
+  background-color: #d97706;
+  color: white;
+}
+
+.report-type-button.cold {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.report-type-button.cold.active {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+  max-height: 70vh;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  margin-bottom: 1.5rem;
+}
+
+.contacts-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.contacts-table thead {
+  position: sticky;
+  top: 0;
+  background-color: #0e9687;
+  color: white;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.contacts-table th {
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.contacts-table th svg {
+  margin-right: 0.25rem;
+}
+
+.contacts-table tbody {
+  font-size: 0.875rem;
+  color: #1f2937;
+}
+
+.contacts-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.contacts-table tbody tr:nth-child(even) {
+  background-color: rgba(106, 184, 164, 0.1);
+}
+
+.contacts-table tbody tr:hover {
+  background-color: rgba(106, 184, 164, 0.2);
+}
+
+.contacts-table td {
+  padding: 0.75rem;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 12rem;
+}
+
+/* Status Badges */
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.status-default {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.status-completed {
+  background-color: #059669;
+  color: white;
+}
+
+.status-working {
+  background-color: #d97706;
+  color: white;
+}
+
+/* Final Status */
+.final-status {
+  border-radius: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: 1px solid;
+}
+
+.final-status-accepted {
+  background-color: #dcfce7;
+  color: #166534;
+  border-color: #86efac;
+}
+
+.final-status-modification {
+  background-color: #fef9c3;
+  color: #854d0e;
+  border-color: #fde047;
+}
+
+.final-status-rejected {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-color: #fca5a5;
+}
+
+.final-status-default {
+  background-color: #f3f4f6;
+  color: #4b5563;
+  border-color: #d1d5db;
+}
+
+/* Action Buttons */
+.action-button {
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.send-button {
+  background-color: #0e9687;
+  color: white;
+}
+
+.send-button:hover {
+  background-color: #0c8278;
+}
+
+.sent-indicator {
+  color: #059669;
+  font-weight: 600;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.pagination-button {
+  padding: 0.25rem 0.75rem;
+  background-color: #e5e7eb;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.pagination-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  font-weight: 600;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .table-container {
+    max-height: 60vh;
+  }
+  
+  .contacts-table {
+    font-size: 0.75rem;
+  }
+  
+  .contacts-table th,
+  .contacts-table td {
+    padding: 0.5rem 0.25rem;
+  }
+  
+  .filter-select,
+  .search-container,
+  .report-button {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.75rem;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease;
+}
